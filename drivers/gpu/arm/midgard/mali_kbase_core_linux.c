@@ -1348,7 +1348,7 @@ static int kbase_api_sticky_resource_map(struct kbase_context *kctx,
 {
 	int ret;
 	u64 i;
-	u64 gpu_addr[BASE_EXT_RES_COUNT_MAX];
+	u64 gpu_addr[BASE_EXT_RES_COUNT_MAX] = {0};
 	size_t copy_size;
 
 	if (!map->count || map->count > BASE_EXT_RES_COUNT_MAX)

@@ -84,7 +84,7 @@ static ssize_t int_id_overrides_write(struct file *file, const char __user *ubuf
 {
 	struct seq_file *sfile = file->private_data;
 	struct kbase_device *kbdev = sfile->private;
-	char raw_str[128];
+	char raw_str[128] = {0};
 	unsigned int id;
 	unsigned int r_val;
 	unsigned int w_val;
@@ -167,7 +167,7 @@ static ssize_t propagate_bits_write(struct file *file, const char __user *ubuf, 
 	struct seq_file *sfile = file->private_data;
 	struct kbase_device *kbdev = sfile->private;
 	/* 32 characters should be enough for the input string in any base */
-	char raw_str[32];
+	char raw_str[32] = {0};
 	unsigned long propagate_bits;
 
 	CSTD_UNUSED(ppos);

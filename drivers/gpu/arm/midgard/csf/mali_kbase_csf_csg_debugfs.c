@@ -237,7 +237,7 @@ static ssize_t kbase_csf_debugfs_scheduler_state_set(struct file *file, const ch
 						     size_t count, loff_t *ppos)
 {
 	struct kbase_device *kbdev = file->private_data;
-	char buf[MAX_SCHED_STATE_STRING_LEN];
+	char buf[MAX_SCHED_STATE_STRING_LEN] = {0};
 
 	CSTD_UNUSED(ppos);
 
